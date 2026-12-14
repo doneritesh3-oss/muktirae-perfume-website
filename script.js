@@ -3,7 +3,7 @@ const status=document.querySelector('#stageStatus');
 let renderer,scene,camera,controls,bottle,auto=true,THREE;
 const setStatus=(s)=>{status.textContent=s};
 function makeLabelTexture(){
-  const tex = new THREE.TextureLoader().load('./assets/muktirae-brand-mark.png');
+  const tex = new THREE.TextureLoader().load('./muktirae-brand-mark.png');
   tex.colorSpace = THREE.SRGBColorSpace;
   tex.anisotropy = 8;
   return tex;
